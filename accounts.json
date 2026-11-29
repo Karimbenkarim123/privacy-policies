@@ -1,0 +1,5 @@
+{
+  "_help": "One entry per store account. Another team adds its own account here once. slug = folder name in the website link.",
+  "slitinova": {"developer": "SlitiNova Studio", "store": "Google Play", "email": "top.of.learning@gmail.com"},
+  "karim-sliti": {"developer": "Karim Sliti", "store": "App Store", "email": "top.of.learning@gmail.com"}
+}

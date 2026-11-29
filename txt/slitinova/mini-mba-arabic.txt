@@ -1,0 +1,63 @@
+سياسة الخصوصية — اختبارات ماجستير إدارة الأعمال
+========================================
+
+نظرة عامة
+توضح سياسة الخصوصية هذه كيفية تعامل تطبيق «اختبارات ماجستير إدارة الأعمال» (التطبيق) المنشور على Google Play من قبل SlitiNova Studio مع المعلومات، وهي تخص هذا التطبيق وحده.
+
+لا نجمع أي بيانات
+لا يجمع التطبيق أي بيانات شخصية ولا يخزنها لدينا ولا يرسلها ولا يبيعها ولا يشاركها. لا توجد لدى SlitiNova Studio خوادم تستقبل معلومات من التطبيق.
+لا يحتوي التطبيق على إعلانات أو أدوات تحليل أو تتبع أو مكتبات خارجية تجمع البيانات، ولا يحتاج إلى حساب أو تسجيل دخول.
+
+البيانات المحفوظة على جهازك
+يُحفظ تقدمك في الدراسة ونتائجك وملاحظاتك والبطاقات التي تنشئها أو تعدلها على جهازك فقط، ولا تُرفع إلينا أبدًا. حذف التطبيق يحذف هذه البيانات.
+
+الصور
+إذا اخترت إضافة صورة (للملف الشخصي أو الشهادة أو بطاقة)، يقرأ التطبيق الصورة التي تختارها فقط ويحفظها على جهازك.
+
+الإشعارات
+تذكيرات الدراسة اختيارية ومحلية على جهازك، دون أي خادم، ويمكنك إيقافها في أي وقت.
+
+المشتريات
+أي شراء داخل التطبيق تتم معالجته بالكامل عبر Google Play، ولا نتلقى اسمك أو بيانات الدفع الخاصة بك.
+
+الأطفال
+لا يجمع التطبيق بيانات شخصية من أي شخص، بما في ذلك الأطفال دون 13 عامًا.
+
+التواصل
+للاستفسار: SlitiNova Studio، البريد الإلكتروني top.of.learning@gmail.com.
+
+Last updated November 29, 2026
+
+
+Privacy Policy — اختبارات ماجستير إدارة الأعمال
+========================================
+
+Overview
+This Privacy Policy explains how the mobile application "اختبارات ماجستير إدارة الأعمال" (the "App"), published on Google Play by SlitiNova Studio ("we", "us"), handles information. It applies only to this App.
+
+No data collection
+The App does not collect, store, transmit, sell or share any personal data. We have no servers that receive information from the App, and SlitiNova Studio cannot see who uses it or how.
+The App contains no advertising, no analytics, no tracking and no third-party SDKs that collect data. No account or sign-in is needed.
+
+Data kept on your device
+Your study progress, scores, bookmarks, notes, and any flashcards you create or edit are saved only on your device. They are never uploaded to us. Deleting the App deletes this data.
+
+Photos
+If you choose to add a photo (for example to your profile, a certificate or a flashcard), the App reads only the picture you pick and keeps it on your device. The App has no access to the rest of your photo library.
+
+Notifications
+Study reminders are optional local notifications scheduled on your device. No push service or server is involved, and you can turn them off at any time in the App or in your device settings.
+
+Purchases
+Any optional in-app purchase is processed entirely by Google Play. We never receive your name, payment card or billing details; we only receive from Google Play the confirmation that content is unlocked on your device.
+
+Children
+The App does not collect personal data from anyone, including children under 13.
+
+Changes
+If this policy changes, the new version will be published at this same address with a new date.
+
+Contact
+Questions about this policy: SlitiNova Studio, email top.of.learning@gmail.com.
+
+Last updated November 29, 2026
