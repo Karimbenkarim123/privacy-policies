@@ -1,11 +1,68 @@
 {
-  "_help": "One entry per app. slug = link name. accounts = which store accounts publish it. lang = en or ar (ar pages are Arabic + English). Optional: photos, purchases, reminders (true/false, default true).",
-  "apps": [
-    {"slug": "mini-mba", "name": "Mini MBA: Business School Prep", "lang": "en", "accounts": ["slitinova", "karim-sliti"]},
-    {"slug": "medical-terminology", "name": "Medical Terminology By Topics", "lang": "en", "accounts": ["slitinova", "karim-sliti"]},
-    {"slug": "nclex-mental-health", "name": "NCLEX Mental Health Review", "lang": "en", "accounts": ["slitinova", "karim-sliti"]},
-    {"slug": "nursing-entrance-exam", "name": "Nursing Entrance Exam Prep", "lang": "en", "accounts": ["slitinova", "karim-sliti"]},
-    {"slug": "medical-terminology-arabic", "name": "المصطلحات الطبية: عربي إنجليزي", "lang": "ar", "accounts": ["slitinova", "karim-sliti"]},
-    {"slug": "mini-mba-arabic", "name": "اختبارات ماجستير إدارة الأعمال", "lang": "ar", "accounts": ["slitinova", "karim-sliti"]}
-  ]
+ "_help": "One entry per app. slug = link name. accounts = which store accounts publish it. lang = en or ar (ar pages are Arabic + English). Optional: photos, purchases, reminders (true/false, default true).",
+ "apps": [
+  {
+   "slug": "mini-mba",
+   "name": "Mini MBA: Business School Prep",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "medical-terminology",
+   "name": "Medical Terminology By Topics",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "nclex-mental-health",
+   "name": "NCLEX Mental Health Review",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "nursing-entrance-exam",
+   "name": "Nursing Entrance Exam Prep",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "medical-terminology-arabic",
+   "name": "المصطلحات الطبية: عربي إنجليزي",
+   "lang": "ar",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "mini-mba-arabic",
+   "name": "اختبارات ماجستير إدارة الأعمال",
+   "lang": "ar",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  },
+  {
+   "slug": "phlebotomy-cpt",
+   "name": "Phlebotomy CPT Exam Prep 2027",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ]
+  }
+ ]
 }
