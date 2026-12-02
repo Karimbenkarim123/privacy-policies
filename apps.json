@@ -72,6 +72,28 @@
     "slitinova",
     "karim-sliti"
    ]
+  },
+  {
+   "slug": "growmatura",
+   "name": "GrowMatura: Heal & Self Growth",
+   "lang": "en",
+   "accounts": [
+    "slitinova",
+    "karim-sliti"
+   ],
+   "photos": false,
+   "reminders": false,
+   "device_data": "Your assessment answers, check-ins, goals, notes, Steadying Plan and settings are saved only on your device, with personal records encrypted. They are never uploaded to us. You can delete everything inside the App, or by deleting the App.",
+   "extra": [
+    [
+     "Adults only",
+     "The App is intended for people aged 18 or older."
+    ],
+    [
+     "Not a medical or emergency service",
+     "The App is not a medical device, therapy or crisis service. If you are in danger, contact your local emergency services or a qualified professional."
+    ]
+   ]
   }
  ]
 }

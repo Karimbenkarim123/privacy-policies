@@ -15,7 +15,7 @@ def en_sections(app, acc):
     out = [("Overview", [f'This Privacy Policy explains how the mobile application "{a}" (the "App"), published on {s} by {d} ("we", "us"), handles information. It applies only to this App.']),
            ("No data collection", [f"The App does not collect, store, transmit, sell or share any personal data. We have no servers that receive information from the App, and {d} cannot see who uses it or how.",
                                    "The App contains no advertising, no analytics, no tracking and no third-party SDKs that collect data. No account or sign-in is needed."]),
-           ("Data kept on your device", ["Your study progress, scores, bookmarks, notes, and any flashcards you create or edit are saved only on your device. They are never uploaded to us. Deleting the App deletes this data."])]
+           ("Data kept on your device", [app.get("device_data", "Your study progress, scores, bookmarks, notes, and any flashcards you create or edit are saved only on your device. They are never uploaded to us. Deleting the App deletes this data.")])]
     if app.get("photos", True):
         out.append(("Photos", ["If you choose to add a photo (for example to your profile, a certificate or a flashcard), the App reads only the picture you pick and keeps it on your device. The App has no access to the rest of your photo library."]))
     if app.get("reminders", True):
@@ -25,6 +25,7 @@ def en_sections(app, acc):
     out += [("Children", ["The App does not collect personal data from anyone, including children under 13."]),
             ("Changes", ["If this policy changes, the new version will be published at this same address with a new date."]),
             ("Contact", [f"Questions about this policy: {d}, email {e}."])]
+    out[-1:-1] = [(t, [p]) for t, p in app.get("extra", [])]
     return out
 
 def ar_sections(app, acc):

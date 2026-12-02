@@ -1,0 +1,32 @@
+Privacy Policy — GrowMatura: Heal & Self Growth
+========================================
+
+Overview
+This Privacy Policy explains how the mobile application "GrowMatura: Heal & Self Growth" (the "App"), published on Google Play by SlitiNova Studio ("we", "us"), handles information. It applies only to this App.
+
+No data collection
+The App does not collect, store, transmit, sell or share any personal data. We have no servers that receive information from the App, and SlitiNova Studio cannot see who uses it or how.
+The App contains no advertising, no analytics, no tracking and no third-party SDKs that collect data. No account or sign-in is needed.
+
+Data kept on your device
+Your assessment answers, check-ins, goals, notes, Steadying Plan and settings are saved only on your device, with personal records encrypted. They are never uploaded to us. You can delete everything inside the App, or by deleting the App.
+
+Purchases
+Any optional in-app purchase is processed entirely by Google Play. We never receive your name, payment card or billing details; we only receive from Google Play the confirmation that content is unlocked on your device.
+
+Children
+The App does not collect personal data from anyone, including children under 13.
+
+Changes
+If this policy changes, the new version will be published at this same address with a new date.
+
+Adults only
+The App is intended for people aged 18 or older.
+
+Not a medical or emergency service
+The App is not a medical device, therapy or crisis service. If you are in danger, contact your local emergency services or a qualified professional.
+
+Contact
+Questions about this policy: SlitiNova Studio, email top.of.learning@gmail.com.
+
+Last updated December 3, 2026
