@@ -93,6 +93,18 @@
      "The App is not a medical device, therapy or crisis service. If you are in danger, contact your local emergency services or a qualified professional."
     ]
    ]
+  },
+  {
+   "slug": "inventaquiz",
+   "name": "InventaQuiz: Card & Quiz Maker",
+   "lang": "en",
+   "accounts": [
+    "karim-sliti"
+   ],
+   "photos": true,
+   "reminders": true,
+   "purchases": false,
+   "device_data": "The materials, chapters, flashcards, quiz questions and notes you create or import, and your study progress, scores, favourites and profile, are saved only on your device. They are never uploaded to us. Deleting the App deletes this data. Copies in your own device backups are handled by your backup provider."
   }
  ]
 }
